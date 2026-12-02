@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="keywords" content="小说精品屋官网,小说系统源码,小说网站源码,小说CMS,小说爬虫,小说采集,小说免费建站,小说程序开发,AI">
-    <meta name="description" content="小说精品屋是一套开源免费的小说系统,基于JAVA语言开发,包括学习版、应用版和微服务版等,是原创文学、书库和小说网站的建站首选.">
-    <title>小说精品屋-GitHub开源小说系统</title>
+    <meta name="keywords" content="小说精品屋,开源小说系统,小说系统源码,Java小说系统,小说网站源码,小说CMS,小说建站系统,小说采集系统,小说爬虫,AI小说系统,小说阅读APP">
+    <meta name="description" content="小说精品屋是一套开源免费的小说系统，基于 Java 语言开发，支持 PC、WAP、H5、Android、iOS、微信小程序等多个终端，是原创文学、书库和小说网站的建站首选。">
+    <title>小说精品屋 - 开源 Java 小说系统 | 小说网站源码</title>  
     <link href="./static/tailwind.min.css" rel="stylesheet">
     <link rel="stylesheet" href="./static/animate.min.css">
 <!-- Particles.js -->
@@ -42,6 +42,13 @@
         .card:hover {
             transform: scale(1.05);
             box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        /* 四个项目卡片等高：两行共用同一个行高，避免上排比下排明显高 */
+        @media (min-width: 768px) {
+            .project-grid {
+                grid-auto-rows: 1fr;
+            }
         }
         .icon-hover {
             transition: transform 0.3s ease;
@@ -195,19 +202,19 @@
 	
 
     <section class="container mx-auto px-6 py-12">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <a href="https://github.com/201206030/novel" target="_blank" class="bg-white p-6 rounded-lg shadow-lg card">
+        <div class="project-grid grid grid-cols-1 md:grid-cols-2 gap-8">
+            <a href="https://github.com/201206030/novel" target="_blank" class="bg-white p-6 rounded-lg shadow-lg card h-full flex flex-col">
                 <div class="flex items-center mb-4">
                     <div class="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center icon-hover">
                         <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
                         </svg>
                     </div>
-                    <h3 class="text-xl font-bold ml-4 hover:text-primary">novel（学习版）</h3>
+                    <h3 class="text-2xl font-bold ml-4 hover:text-primary">novel（学习版）</h3>
                 </div>
                 <p class="text-gray-700">novel 是一套基于时下最新 Java 技术栈 Spring Boot 3 + Vue 3 开发的前后端分离学习型小说项目，配备保姆级教程手把手教你从零开始开发上线一套生产级别的 Java 系统，由小说门户系统、作家后台管理系统、平台后台管理系统等多个子系统构成。</p>
             </a>
-			<a href="https://github.com/201206030/novel-plus" target="_blank" class="bg-white p-6 rounded-lg shadow-lg card">
+			<a href="https://github.com/201206030/novel-plus" target="_blank" class="bg-white p-6 rounded-lg shadow-lg card h-full flex flex-col">
                 <div class="flex items-center mb-4">
                     <div class="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center icon-hover">
                         <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -218,18 +225,7 @@
                 </div>
                 <p class="text-gray-700">novel-plus 是一个多端（PC、移动）阅读，功能完善的小说 CMS 系统。由前台门户系统、作家后台管理系统、平台后台管理系统和爬虫管理系统等多个子系统构成，包括小说推荐、作品检索、小说排行、小说阅读、小说评论、会员中心、作家专区等功能，支持自定义多模版、可拓展的多种小说内容存储方式（内置数据库分表存储和 TXT 文本存储）、阅读主题切换、多爬虫源自动采集和更新测试数据、AI写作、会员充值、订阅模式、新闻发布和实时统计报表。</p>
 			</a>
-			<a href="https://github.com/201206030/novel-cloud" target="_blank" class="bg-white p-6 rounded-lg shadow-lg card">
-                <div class="flex items-center mb-4">
-                    <div class="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center icon-hover">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-                        </svg>
-                    </div>
-                    <h3 class="text-2xl font-bold ml-4 hover:text-primary">novel-cloud（微服务版）</h3>
-                </div>
-                <p class="text-gray-700">novel-cloud 是基于 novel 构建的 Spring Cloud 微服务技术栈学习型小说项目。选用了 Spring Boot 3 、Spring Cloud 2022、Spring Cloud Alibaba 2022、MyBatis-Plus、ShardingSphere-JDBC、Redis、RabbitMQ、Elasticsearch 等流行技术，集成了 Nacos 注册/配置中心、Spring Cloud Gateway 网关、Spring Boot Admin 监控中心、XXL-JOB 分布式调度中心等基础服务。</p>
-			</a>
-			<a href="https://www.xxyopen.com/2026/10/22/news/novel-app.html" target="_blank" class="bg-white p-6 rounded-lg shadow-lg card">
+			<a href="https://www.xxyopen.com/2026/10/22/news/novel-app.html" target="_blank" class="bg-white p-6 rounded-lg shadow-lg card h-full flex flex-col">
                 <div class="flex items-center mb-4">
                     <div class="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center icon-hover">
                         <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -239,6 +235,17 @@
                     <h3 class="text-2xl font-bold ml-4 hover:text-primary">novel-app（客户端）</h3>
                 </div>
                 <p class="text-gray-700">novel-app 是基于 uni-app（Vue 3 + Vite） 开发的 novel-plus 客户端，一套代码即可编译为 H5、Android、iOS 和微信小程序。与 novel-plus 后端共用数据库和接口，实现数据互通，降低多端开发、部署与维护成本。</p>
+			</a>
+            <a href="https://www.xxyopen.com/2026/12/02/news/novel-app-flutter.html" target="_blank" class="bg-white p-6 rounded-lg shadow-lg card h-full flex flex-col">
+                <div class="flex items-center mb-4">
+                    <div class="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center icon-hover">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold ml-4 hover:text-primary">novel-app-flutter（客户端）</h3>
+                </div>
+                <p class="text-gray-700">novel-app-flutter 是基于 Flutter 3（Dart 3.2+）开发的 novel-plus 原生客户端，一套 Dart 代码编译为 Android 和 iOS 原生应用。与 novel-plus 后端共用数据库和接口，数据天然互通。</p>
 			</a>
         
            
